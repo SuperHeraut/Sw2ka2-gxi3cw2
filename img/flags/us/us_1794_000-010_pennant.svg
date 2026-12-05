@@ -3,8 +3,8 @@
 
 <svg
    width="12036"
-   height="600"
-   viewBox="0 0 3184.5253 158.75"
+   height="1800.0001"
+   viewBox="0 0 3184.5253 476.25003"
    version="1.1"
    id="svg8"
    inkscape:export-filename="C:\Users\drk22\Documents\GXI3CW2\JáÈŭcèŭ\Èŭmen\Fa\flamme2.png"
@@ -29,7 +29,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.043885741"
-     inkscape:cx="8260.0861"
+     inkscape:cx="8237.2997"
      inkscape:cy="1857.0952"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -45,7 +45,7 @@
      inkscape:pagecheckerboard="true"
      inkscape:snap-smooth-nodes="false"
      inkscape:window-width="1920"
-     inkscape:window-height="1009"
+     inkscape:window-height="1057"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -78,8 +78,8 @@
        sodipodi:nodetypes="ccccc"
        inkscape:connector-curvature="0"
        id="path1"
-       d="m -112.33452,531.94293 v 158.75 h 9.525 v -158.75 z"
-       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.0156517px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+       d="M -112.33452,531.94293 V 1008.193 h 9.525 V 531.94293 Z"
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.0271095px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="ccccccccccc"
        inkscape:connector-curvature="0"
@@ -120,7 +120,7 @@
        sodipodi:nodetypes="ccccc"
        inkscape:connector-curvature="0"
        id="path9"
-       d="m 940.74522,670.67921 116.00858,-2.22486 0,-114.27284 -116.00858,-2.22486 z"
+       d="m 940.74522,670.67921 116.00858,-2.22486 V 554.18151 l -116.00858,-2.22486 z"
        style="fill:#b31942;fill-opacity:1;stroke:none;stroke-width:0.28576px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="ccccccccccc"
