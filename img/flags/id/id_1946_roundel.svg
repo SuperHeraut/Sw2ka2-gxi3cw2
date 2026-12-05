@@ -29,7 +29,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.30222223"
-     inkscape:cx="1144.8529"
+     inkscape:cx="1146.5073"
      inkscape:cy="1027.3897"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -45,7 +45,7 @@
      inkscape:pagecheckerboard="true"
      inkscape:snap-smooth-nodes="false"
      inkscape:window-width="1920"
-     inkscape:window-height="1009"
+     inkscape:window-height="1057"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -79,6 +79,6 @@
        inkscape:connector-curvature="0"
        id="path2"
        d="m 137.96132,632.64285 c 0,-116.90026 94.7664,-211.66666 211.66668,-211.66666 116.90028,0 211.66664,94.7664 211.66664,211.66666 z"
-       style="opacity:1;fill:#bc002d;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.331452;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.501961" />
+       style="opacity:1;fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.331452;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.501961" />
   </g>
 </svg>
