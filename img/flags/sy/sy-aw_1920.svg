@@ -29,7 +29,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.24532453"
-     inkscape:cx="1357.3857"
+     inkscape:cx="1359.4238"
      inkscape:cy="1318.6614"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -68,12 +68,6 @@
      id="layer1"
      transform="translate(112.33452,-299.26786)">
     <path
-       sodipodi:nodetypes="cccccccccc"
-       inkscape:connector-curvature="0"
-       id="path824"
-       d="m 135.31548,458.01786 h -238.125 l 0,158.75 238.125,158.75 h 238.125 l 238.125,-158.75 v -158.75 l -238.125,-158.75 -238.125,0 z"
-       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.75466px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-    <path
        style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.511668px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m -102.80952,299.26786 h -9.525 v 476.25 h 9.525 z"
        id="path819"
@@ -96,7 +90,7 @@
        inkscape:connector-curvature="0"
        id="path3"
        d="m -23.43452,458.01786 h -79.375 v -158.75 h 79.375 z"
-       style="fill:#0000a8;fill-opacity:1;stroke:none;stroke-width:0.584885px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+       style="fill:#0020a8;fill-opacity:1;stroke:none;stroke-width:0.584885px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        sodipodi:nodetypes="cccc"
        inkscape:connector-curvature="0"
@@ -122,5 +116,12 @@
        inkscape:transform-center-y="1.814477e-06"
        d="m 254.37798,418.33036 11.8415,59.53126 33.72176,-50.46817 -11.84152,59.53126 50.46817,-33.72174 -33.72174,50.46815 59.53124,-11.8415 -50.46817,33.72176 59.53126,11.84148 -59.53124,11.8415 50.46815,33.72176 -59.53126,-11.8415 33.72176,50.46814 -50.46817,-33.72174 11.8415,59.53125 -33.72174,-50.46815 -11.8415,59.53124 -11.8415,-59.53126 -33.72174,50.46816 11.84148,-59.53124 -50.46814,33.72174 33.72175,-50.46816 -59.53126,11.8415 50.46816,-33.72174 -59.53125,-11.8415 59.53125,-11.8415 -50.46815,-33.72174 59.53125,11.8415 -33.72175,-50.46817 50.46816,33.72176 -11.8415,-59.53126 33.72174,50.46815 z"
        sodipodi:nodetypes="ccccccccccccccccccccccccccccccccc" />
+    <path
+       id="path8"
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.593978;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+       inkscape:transform-center-x="2.8090944e-06"
+       inkscape:transform-center-y="1.814477e-06"
+       d="m 266.21948,477.86162 33.72176,-50.46817 -11.84152,59.53126 50.46817,-33.72174 -33.72174,50.46815 59.53124,-11.8415 -50.46817,33.72176 59.53126,11.84148 -59.53124,11.8415 50.46815,33.72176 -59.53126,-11.8415 33.72176,50.46814 -50.46817,-33.72174 11.8415,59.53125 -33.72174,-50.46815 -11.8415,59.53124 -11.8415,-59.53126 -33.72174,50.46816 11.84148,-59.53124 -50.46814,33.72174 33.72175,-50.46816 -59.53126,11.8415 50.46816,-33.72174 -59.53125,-11.8415 59.53125,-11.8415 -50.46815,-33.72174 59.53125,11.8415 -33.72175,-50.46817 50.46816,33.72176 -11.8415,-59.53126 33.72174,50.46815 11.8415,-59.53124 z m -130.904,-178.59376 v 158.75 h -238.125 v 158.75 l 238.125,158.75 h 238.125 l 238.125,-158.75 v -158.75 l -238.125,-158.75 z"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccc" />
   </g>
 </svg>

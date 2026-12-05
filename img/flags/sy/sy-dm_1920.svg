@@ -68,11 +68,11 @@
      id="layer1"
      transform="translate(112.33452,-299.26786)">
     <path
-       sodipodi:nodetypes="ccccccc"
+       sodipodi:nodetypes="cccccccssszs"
        inkscape:connector-curvature="0"
        id="path824"
-       d="m 135.31548,458.01786 h -238.125 l 0,317.5 714.375,0 v -476.25 h -476.25 z"
-       style="fill:#0000a8;fill-opacity:1;stroke:none;stroke-width:1.75466px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+       d="m 135.31548,458.01786 h -238.125 v 317.5 h 714.375 v -476.25 h -476.25 z m 214.3125,79.37502 c 0,52.60512 -42.64488,95.25 -95.25,95.25 -52.60512,0 -95.25,-42.64488 -95.25,-95.25 0,-52.60512 42.64488,-95.25 95.25,-95.25 52.60512,0 95.25,42.64488 95.25,95.25 z"
+       style="fill:#0020a8;fill-opacity:1;stroke:none;stroke-width:1.75466px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
     <path
        style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.511668px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m -102.80952,299.26786 h -9.525 v 476.25 h 9.525 z"
@@ -96,12 +96,10 @@
        inkscape:connector-curvature="0"
        id="path3"
        d="m -23.43452,458.01786 h -79.375 v -158.75 h 79.375 z"
-       style="fill:#0000a8;fill-opacity:1;stroke:none;stroke-width:0.584885px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
-    <circle
-       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:3.873;stroke-linecap:round;stroke-linejoin:round"
+       style="fill:#0020a8;fill-opacity:1;stroke:none;stroke-width:0.584885px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
        id="path4"
-       cx="254.37798"
-       cy="537.39288"
-       r="95.25" />
+       style="fill:#ffffff;stroke-width:3.873;stroke-linecap:round;stroke-linejoin:round"
+       d="m 349.62798,537.39288 a 95.25,95.25 0 0 1 -95.25,95.25 95.25,95.25 0 0 1 -95.25,-95.25 95.25,95.25 0 0 1 95.25,-95.25 95.25,95.25 0 0 1 95.25,95.25 z" />
   </g>
 </svg>
